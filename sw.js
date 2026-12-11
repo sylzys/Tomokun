@@ -1,6 +1,6 @@
 "use strict";
 const PREFIX = "english-adventure:" + self.registration.scope + ":";
-const CACHE = PREFIX + "v2-842a84b26b8ebe87";
+const CACHE = PREFIX + "cloud-f054cc18b1cd3b50";
 const ASSETS = ["index.html", "manifest.json", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 const URLS = ASSETS.map(p => new URL(p,self.registration.scope).href);
 const INDEX = URLS[0];
